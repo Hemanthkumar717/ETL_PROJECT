@@ -1,0 +1,6 @@
+validate,status
+count check,pass
+null values check,pass
+duplicate records check,pass
+aggregate check,pass
+datacomparison_totalamount,pass
